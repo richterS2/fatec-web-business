@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AGENDA</string>
+    <string name="name">Daniel</string>
+    <string name="surname">Richter</string>
+
+    <string name="novo_aluno">+</string>
+    <string name="ok">Ok</string>
+
+</resources>
