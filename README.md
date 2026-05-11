@@ -1,6 +1,6 @@
 # FATEC Web Business
 
-Educational projects and technology workshops developed while serving as Senior Mobile Professor in the Internet for Business program at FATEC São Bernardo do Campo.
+Educational projects and technology courses developed while serving as Senior Mobile Professor in the Internet for Business program at FATEC São Bernardo do Campo.
 
 This repository contains practical web and mobile development training projects created during educational workshops focused on introducing students to modern software engineering concepts, real-world development workflows and digital product creation.
 
